@@ -1,0 +1,25 @@
+# Note: For live IndicTrans2 inference, deploy on Python 3.10-3.12 with a CUDA GPU.
+# Upstream IndicTrans2 pins transformers==4.53.2 for trust_remote_code compatibility.
+
+# Web API & configuration
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+
+# Translation model & preprocessing
+torch
+transformers==4.53.2
+sentencepiece
+sacremoses
+accelerate
+huggingface_hub
+indictranstoolkit
+
+# Document extraction & HarfBuzz-shaped Indic PDF export
+pypdf
+python-docx
+pandas
+fpdf2
+uharfbuzz
+fonttools

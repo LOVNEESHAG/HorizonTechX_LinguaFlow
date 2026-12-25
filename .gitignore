@@ -1,0 +1,34 @@
+# Secrets & environment files (NEVER commit real keys)
+.env
+*.env
+!.env.example
+
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Notebooks & OS clutter
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime caches, downloaded fonts & temp files
+linguaflow_fonts/
+*.ttf
+tmp/
+
+# Local test outputs & upstream cloned repo kept locally
+/LinguaFlow_*.pdf
+/LinguaFlow_*.docx
+/LinguaFlow_*.txt
+/LinguaFlow_*.csv
+/IndicTrans2-main/
+
+# Future frontend build/deps
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
